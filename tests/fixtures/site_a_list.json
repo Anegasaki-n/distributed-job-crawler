@@ -1,0 +1,35 @@
+{
+  "code": 200,
+  "data": {
+    "count": 3,
+    "list": [
+      {
+        "job_id": "A1001",
+        "title": "Python 开发工程师（示例）",
+        "salary": "10-15K",
+        "company": "示例科技有限公司",
+        "city": "北京",
+        "url": "https://www.site-a.example.com/job/A1001",
+        "description": "岗位职责：\n1. 负责数据采集与清洗（示例数据）；\n2. 维护采集任务调度。"
+      },
+      {
+        "job_id": "A1002",
+        "title": "数据采集工程师（示例）",
+        "salary": "1.5-2.5万",
+        "company": "示例网络有限公司",
+        "city": "深圳",
+        "url": "https://www.site-a.example.com/job/A1002",
+        "description": "岗位职责：\n1. 负责爬虫系统设计与维护（示例数据）。"
+      },
+      {
+        "job_id": "A1003",
+        "title": "后端开发工程师（示例）",
+        "salary": "12-18K·13薪",
+        "company": "示例信息服务有限公司",
+        "city": "杭州",
+        "url": "https://www.site-a.example.com/job/A1003",
+        "description": "岗位职责：\n1. 负责接口设计与服务端开发（示例数据）。"
+      }
+    ]
+  }
+}

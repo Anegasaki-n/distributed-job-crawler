@@ -1,0 +1,12 @@
+scrapy>=2.11
+requests>=2.31
+pymysql>=1.0
+# 站点 B 的登录态读取（CDP：读 cookie / 页面 token）
+websocket-client>=1.6
+# 站点 B 的 TLS/HTTP2 指纹：带 meta["impersonate"] 的请求交给 curl_cffi
+curl_cffi>=0.9
+scrapy-impersonate>=1.4
+# 登录 / 巡检
+playwright>=1.40
+# 测试
+pytest>=7.0

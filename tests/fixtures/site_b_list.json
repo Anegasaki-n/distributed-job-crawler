@@ -1,0 +1,73 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "jobs": [
+      {
+        "job_id": "B2001",
+        "job_name": "Python 开发工程师",
+        "salary": "15-25K",
+        "city": "北京",
+        "company": "示例公司",
+        "experience": "3-5年",
+        "degree": "本科",
+        "skills": ["Python", "爬虫"],
+        "tags": ["3-5年", "本科"],
+        "security_id": "sec-2001",
+        "list_id": "list-1"
+      },
+      {
+        "job_id": "B2002",
+        "job_name": "爬虫工程师（示例）",
+        "salary": "10-15K",
+        "city": "深圳",
+        "company": "示例网络",
+        "experience": "1-3年",
+        "degree": "大专",
+        "skills": ["Python", "反爬"],
+        "tags": ["1-3年", "大专"],
+        "security_id": "sec-2002",
+        "list_id": "list-2"
+      },
+      {
+        "job_id": "B2003",
+        "job_name": "数据工程师（示例）",
+        "salary": "20-30K·13薪",
+        "city": "杭州",
+        "company": "示例数据",
+        "experience": "3-5年",
+        "degree": "本科",
+        "skills": ["SQL", "Python"],
+        "tags": ["3-5年", "本科"],
+        "security_id": "sec-2003",
+        "list_id": "list-3"
+      },
+      {
+        "job_id": "B2004",
+        "job_name": "后端工程师（示例）",
+        "salary": "12-18K",
+        "city": "北京",
+        "company": "示例科技",
+        "experience": "经验不限",
+        "degree": "学历不限",
+        "skills": ["Go"],
+        "tags": [],
+        "security_id": "sec-2004",
+        "list_id": "list-4"
+      },
+      {
+        "job_id": "B2005",
+        "job_name": "测试开发工程师（示例）",
+        "salary": "10-14K",
+        "city": "上海",
+        "company": "示例软件",
+        "experience": "1-3年",
+        "degree": "本科",
+        "skills": ["Python", "自动化"],
+        "tags": ["1-3年", "本科"],
+        "security_id": "sec-2005",
+        "list_id": "list-5"
+      }
+    ]
+  }
+}

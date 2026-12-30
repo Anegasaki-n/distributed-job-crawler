@@ -1,0 +1,16 @@
+{
+  "code": 0,
+  "message": "ok",
+  "data": {
+    "job": {
+      "job_id": "B2001",
+      "job_name": "Python 开发工程师",
+      "description": "岗位职责：\n1. 负责数据采集系统的设计与维护（示例数据）；\n2. 负责采集任务的稳定运行。\n\n任职要求：\n1. 熟悉 Python 与常见数据库。",
+      "city": "北京",
+      "salary": ""
+    },
+    "brand": {
+      "brand_name": "示例科技有限公司"
+    }
+  }
+}
